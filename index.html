@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boda WyW</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Poppins:wght@300&display=swap" rel="stylesheet">
+</head>
+    <body>
+
+        <header class="hero">
+        <div class="hero-blur-bg"></div>
+        
+        <div class="header-content">
+            <h1>Walter 
+                & 
+                Wendy</h1>
+            <p class="subtitulo">¡Nos Casamos!</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="cuenta-regresiva">
+            <h2>Faltan:</h2>
+            <div id="reloj" aria-live="polite">
+                <span id="dias">00</span>d : <span id="horas">00</span>h : <span id="minutos">00</span>m : <span id="segundos">00</span>s
+            </div>
+        </section>
+        <section id="historia" class="seccion-historia">
+            <div class="contenedor-historia">
+                <h2 class="titulo-historia">Nuestra Historia</h2>
+                
+                <article class="historia-item">
+                    <div class="historia-texto">
+                        <h3>El Comienzo</h3>
+                        <p>
+                           Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio consectetur corrupti illo qui debitis, velit ipsam deleniti quasi nostrum sit aspernatur officiis molestiae veritatis! Qui deleniti magni saepe accusamus magnam!
+                        </p>
+                        <blockquote class="cita">
+                            "Donde hay amor, hay vida."
+                        </blockquote>
+                    </div>
+                    <div class="historia-imagen">
+                        <img src="Imagenes/Primera-foto-juntos.jpeg" alt="Primera foto de mis papás juntos" loading="lazy">
+                    </div>
+                </article>
+
+                <article class="historia-item inverso">
+                    <div class="historia-texto">
+                        <h3>El Camino Juntos</h3>
+                        <p>
+                            Al día de hoy después de 10 años juntos y más de 8 de habernos dado el Sí, volvemos a reafirmar nuestro compromiso con más amor que nunca. Cada día ha sido una bendición entre bailes y risas, bromas y alegrías y sabemos que el futuro será aún más maravilloso con la bendición de Dios
+                        </p>
+                    </div>
+                    <div class="historia-imagen">
+                        <img src="Imagenes/Foto-actual.jpeg" alt="Mis papás en la actualidad" loading="lazy">
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="galeria" class="galeria-seccion">
+            <div class="contenedor-galeria">
+                <h2 class="titulo-galeria">Nuestros Momentos</h2>
+                
+                <div class="slider-container">
+                    <div class="slider-track" id="slider-track">
+                        <figure class="slider-item">
+                            <img src="Imagenes/galeria-1.jpeg" alt="cumpleaños del novio" loading="lazy">
+                            <figcaption>Cumpleaños N°44 del novio</figcaption>
+                        </figure>
+                        <figure class="slider-item">
+                            <img src="Imagenes/galeria-2.jpeg" alt="Foto felices" class="enfocar-arriba" loading="lazy">
+                            <figcaption>Vacaciones familiares en la playa.</figcaption>
+                        </figure>
+                        <figure class="slider-item">
+                            <img src="Imagenes/momento3.jpg" alt="Foto de ellos riendo juntos" loading="lazy">
+                            <figcaption>Siempre riendo, siempre juntos.</figcaption>
+                        </figure>
+                        </div>
+
+                    <button class="slider-btn prev" aria-label="Anterior">&lt;</button>
+                    <button class="slider-btn next" aria-label="Siguiente">&gt;</button>
+                </div>
+                
+                <div class="slider-dots" id="slider-dots">
+                    </div>
+            </div>
+        </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
